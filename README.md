@@ -9,7 +9,7 @@
 </a>
 
 <!-- Divider -->
-<p align="center">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
+<hr>
 
 <!-- Developer Introduction -->
 <a href="https://github.com/Kyn0uX">
