@@ -12,8 +12,8 @@
 <hr>
 
 <!-- Developer Introduction -->
-<a href="https://github.com/Kyn0uX">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1800&color=10B981&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;Build%2C+test%2C+ship" alt="Full-Stack Developer | Code, Build, Improve" />
+<a href="https://github.com/Kryn0uX">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1800&color=10B981&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;Code.+Build.+Improve." alt="Full-Stack Developer | Code. Build. Improve." />
 </a>
 
 
@@ -46,9 +46,15 @@
 
 ### `// contact.log /`
 
-<a href="https://github.com/Kyn0uX"><img src="https://img.shields.io/badge/GitHub-Kyn0uX-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/kylejoshuanoelalvaro/"><img src="https://img.shields.io/badge/LinkedIn-Kyle%20Alvaro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:kydev1323@gmail.com"><img src="https://img.shields.io/badge/Email-kydev1323%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/Kryn0uX">
+  <img src="https://img.shields.io/badge/GitHub-Kryn0ux-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/kylejoshuanoelalvaro/">
+  <img src="https://img.shields.io/badge/LinkedIn-Kyle%20Joshua%20Noel%20Alvaro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:kydev1323@gmail.com">
+  <img src="https://img.shields.io/badge/Email-kydev1323%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
 </div>
 
