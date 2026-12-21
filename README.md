@@ -4,7 +4,7 @@
 
 
 <!-- Personal Introduction -->
-<a href="https://github.com/Kyn0uX">
+<a href="https://github.com/Kryn0uX">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2800&pause=1800&color=10B981&center=true&vCenter=true&width=600&lines=Hello+World!+I'm+Kyle!;Kryn0ux" alt="Hello World! I'm Kyle! | Kryn0ux" />
 </a>
 
@@ -24,7 +24,7 @@
 
 <br /><br />
 
-<a href="https://kyn0ux.github.io/Portfolio/">
+<a href="https://kryn0ux.github.io/Portfolio/">
   <img src="https://img.shields.io/badge/Portfolio-projects%2C%20stack%20%26%20contact-10b981?style=for-the-badge&labelColor=0d1117&logo=firefoxbrowser&logoColor=white" alt="View my portfolio" />
 </a>
 
@@ -87,9 +87,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Kyn0uX&background=0d1117&border=2d6a4f&border_radius=14&stroke=1e293b&ring=10b981&fire=34d399&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=34d399&sideLabels=e2e8f0&dates=8b949e&cache_seconds=86400" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Kyn0uX&background=ffffff&border=d1d5db&border_radius=14&stroke=e5e7eb&ring=059669&fire=059669&currStreakNum=111827&sideNums=111827&currStreakLabel=047857&sideLabels=374151&dates=6b7280&cache_seconds=86400" />
-  <img alt="Kyle's GitHub streak" src="https://streak-stats.demolab.com/?user=Kyn0uX&background=0d1117&border=2d6a4f&border_radius=14&stroke=1e293b&ring=10b981&fire=34d399&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=34d399&sideLabels=e2e8f0&dates=8b949e&cache_seconds=86400" width="520" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Kryn0uX&background=0d1117&border=2d6a4f&border_radius=14&stroke=1e293b&ring=10b981&fire=34d399&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=34d399&sideLabels=e2e8f0&dates=8b949e&cache_seconds=86400" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Kryn0uX&background=ffffff&border=d1d5db&border_radius=14&stroke=e5e7eb&ring=059669&fire=059669&currStreakNum=111827&sideNums=111827&currStreakLabel=047857&sideLabels=374151&dates=6b7280&cache_seconds=86400" />
+  <img alt="Kyle's GitHub streak" src="https://streak-stats.demolab.com/?user=Kryn0uX&background=0d1117&border=2d6a4f&border_radius=14&stroke=1e293b&ring=10b981&fire=34d399&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=34d399&sideLabels=e2e8f0&dates=8b949e&cache_seconds=86400" width="520" />
 </picture>
 
 </div>
@@ -119,9 +119,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/output/github-contribution-grid-snake-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/output/github-contribution-grid-snake.svg?v=2" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Kyn0uX/Kyn0uX/output/github-contribution-grid-snake.svg?v=2" width="720" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kryn0uX/Kryn0uX/output/github-contribution-grid-snake-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kryn0uX/Kryn0uX/output/github-contribution-grid-snake.svg?v=2" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Kryn0uX/Kryn0uX/output/github-contribution-grid-snake.svg?v=2" width="720" />
 </picture>
 
 <sub>powered by <a href="https://github.com/Platane/snk">Platane/snk</a></sub>
