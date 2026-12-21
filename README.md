@@ -5,7 +5,7 @@
 
 <!-- Personal Introduction -->
 <a href="https://github.com/Kyn0uX">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2800&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=Hello+World!+I'm+Kyle;Kyn0ux" alt="Hello World! I'm Kyle | Kyn0ux" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2800&pause=1800&color=10B981&center=true&vCenter=true&width=600&lines=Hello+World!+I'm+Kyle!;Kryn0ux" alt="Hello World! I'm Kyle! | Kryn0ux" />
 </a>
 
 <!-- Divider -->
@@ -13,7 +13,7 @@
 
 <!-- Developer Introduction -->
 <a href="https://github.com/Kyn0uX">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;Nuxt+%C2%B7+Laravel+%C2%B7+Node.js;Build%2C+test%2C+ship" alt="Full-Stack Developer · Nuxt · Laravel · Node.js · Build, test, ship" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1800&color=10B981&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;Build%2C+test%2C+ship" alt="Full-Stack Developer | Build, test, ship" />
 </a>
 
 
