@@ -13,7 +13,7 @@
 
 <!-- Developer Introduction -->
 <a href="https://github.com/Kyn0uX">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1800&color=10B981&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;Build%2C+test%2C+ship" alt="Full-Stack Developer | Build, test, ship" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1800&color=10B981&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;Build%2C+test%2C+ship" alt="Full-Stack Developer | Code, Build, Improve" />
 </a>
 
 
